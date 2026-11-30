@@ -101,6 +101,9 @@ export * from './data/IApiObjectType';
 export * from './data/IApiPasswordStrength';
 export * from './data/IApiPayment';
 export * from './data/IApiProject';
+export * from './data/IApiPromptField';
+export * from './data/IApiPromptFieldEvaluationResult';
+export * from './data/IApiPromptFieldManualEvaluationBudget';
 export * from './data/IApiRecurrencePattern';
 export * from './data/IApiResult';
 export * from './data/IApiSaveResponse';
@@ -117,6 +120,7 @@ export * from './data/IApiGoodFinalPrice';
 export * from './data/query/IApiQuery';
 export * from './data/query/IApiQueryFilters';
 export * from './constants/ImportResult';
+export * from './constants/PromptFieldRejectionReason';
 export * from './interfaces/ITranslatableString';
 export * from './interfaces/ITokenData';
 
