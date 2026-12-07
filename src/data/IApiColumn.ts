@@ -19,6 +19,7 @@ type TAdditionalFieldItem = {
     FieldId: number;
     ItemGUID: string;
     IsSystem?: boolean; // Added in 9.3
+    IsPromptField?: boolean; // Added in 10.2
     Data?: TAdditionalFieldItemData | null; // Added in 9.3 + 9.2 hotfix
 };
 
