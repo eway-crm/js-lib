@@ -69,4 +69,8 @@ export default class LicenseRestrictionKeys {
     static xsltTransformationsAdministrationForSales = 'XsltTransformationsAdministrationForSales';
     static xsltTransformationsAdministrationForProjects = 'XsltTransformationsAdministrationForProjects';
     static xsltTransformationsAdministrationForMarketing = 'XsltTransformationsAdministrationForMarketing';
+    static promptFieldsAutomaticEvaluationForCaCAndRest = 'PromptFieldsAutomaticEvaluationForCaCAndRest';
+    static promptFieldsAutomaticEvaluationForSales = 'PromptFieldsAutomaticEvaluationForSales';
+    static promptFieldsAutomaticEvaluationForProjects = 'PromptFieldsAutomaticEvaluationForProjects';
+    static promptFieldsAutomaticEvaluationForMarketing = 'PromptFieldsAutomaticEvaluationForMarketing';
 }
